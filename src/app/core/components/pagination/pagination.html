@@ -1,0 +1,45 @@
+<div class="pagination-wrapper">
+  <!-- Selector de registros por página y controles en una sola línea -->
+  <div class="pagination-controls">
+    @if (showPerPageSelector()) {
+    <div class="per-page-selector">
+      <label class="per-page-label" for="per-page-select">Mostrar:</label>
+      <select
+        id="per-page-select"
+        class="per-page-dropdown"
+        [value]="perPage()"
+        (change)="onPerPageChange($event)"
+      >
+        @for (option of availablePerPageOptions(); track option) {
+        <option [value]="option">{{ option }}</option>
+        }
+      </select>
+      <span class="per-page-label">por página</span>
+    </div>
+    }
+
+    <!-- Información de registros -->
+    @if (totalItems() > 0) {
+    <div class="per-page-info">{{ recordsInfo() }}</div>
+    }
+
+    <!-- Controles de paginación -->
+    @if (pages() > 1) {
+    <div class="pagination-container">
+      @for (page of getPagesList(); track page) {
+      <button
+        class="pagination-btn"
+        [class.pagination-btn-active]="page === activePage()"
+        [routerLink]="[]"
+        [queryParams]="{ _page: page, _per_page: perPage() }"
+        (click)="activePage.set(page)"
+        [attr.aria-label]="'Ir a página ' + page"
+        [attr.aria-current]="page === activePage() ? 'page' : null"
+      >
+        {{ page }}
+      </button>
+      }
+    </div>
+    }
+  </div>
+</div>

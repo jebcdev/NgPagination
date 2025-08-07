@@ -1,0 +1,26 @@
+@if (allPostsRs.isLoading()) {
+<is-loading />
+} @else if (!allPostsRs.hasValue()) {
+<is-empty />
+} @else if (allPostsRs.error()) {
+<is-error />
+} @else if (allPostsRs.hasValue()) {
+<!-- Data -->
+@if(paginationData()){
+<pagination
+  [pages]="allPostsRs.value().pages!"
+  [currentPage]="paginationService.currentPage()"
+  [perPage]="paginationService.perPage()"
+  [totalItems]="allPostsRs.value().items!"
+  (perPageChange)="onPerPageChange($event)"
+/>}
+<div
+  class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 p-6"
+>
+  @for (post of allPostsRs.value().data; track $index) {
+
+  <post-preview-card [post]="post" />
+  }
+</div>
+<!-- Data -->
+}

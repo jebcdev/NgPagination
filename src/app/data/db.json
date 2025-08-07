@@ -1,0 +1,1390 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introducción a JavaScript ES6: Las características que debes conocer",
+      "content": "JavaScript ES6 introdujo muchas características nuevas que revolucionaron el desarrollo web. En este tutorial exploraremos arrow functions, destructuring, template literals y más.",
+      "category": "Programación",
+      "tags": ["javascript", "tutorial", "frontend", "es6", "web-development"],
+      "author": "Ana García",
+      "date": "2025-01-15"
+    },
+    {
+      "id": 2,
+      "title": "Cómo crear una aplicación React desde cero",
+      "content": "Guía completa para crear tu primera aplicación React. Aprenderás desde la configuración inicial hasta el despliegue en producción.",
+      "category": "Programación",
+      "tags": [
+        "react",
+        "tutorial",
+        "javascript",
+        "components",
+        "web-development"
+      ],
+      "author": "Carlos Rodríguez",
+      "date": "2025-01-14"
+    },
+    {
+      "id": 3,
+      "title": "Los mejores gadgets tecnológicos de 2025",
+      "content": "Descubre los dispositivos más innovadores del año. Desde smartphones hasta wearables, analizamos las últimas tendencias tecnológicas.",
+      "category": "Tecnología",
+      "tags": [
+        "gadgets",
+        "technology",
+        "innovation",
+        "smartphones",
+        "wearables"
+      ],
+      "author": "María López",
+      "date": "2025-01-13"
+    },
+    {
+      "id": 4,
+      "title": "Rutina matutina para una vida más productiva",
+      "content": "Transforma tu día con estos hábitos matutinos respaldados por la ciencia. Mejora tu productividad y bienestar general.",
+      "category": "Lifestyle",
+      "tags": [
+        "productivity",
+        "habits",
+        "morning-routine",
+        "wellness",
+        "lifestyle"
+      ],
+      "author": "David Martín",
+      "date": "2025-01-12"
+    },
+    {
+      "id": 5,
+      "title": "Guía completa de Machine Learning para principiantes",
+      "content": "Aprende los conceptos fundamentales del aprendizaje automático con ejemplos prácticos y proyectos reales.",
+      "category": "Programación",
+      "tags": ["machine-learning", "tutorial", "ai", "data-science", "python"],
+      "author": "Elena Fernández",
+      "date": "2025-01-11"
+    },
+    {
+      "id": 6,
+      "title": "Los mejores destinos para viajar en 2025",
+      "content": "Explora destinos únicos y experiencias inolvidables. Desde playas paradisíacas hasta ciudades culturales.",
+      "category": "Viajes",
+      "tags": ["travel", "destinations", "vacation", "culture", "adventure"],
+      "author": "Javier Ruiz",
+      "date": "2025-01-10"
+    },
+    {
+      "id": 7,
+      "title": "Técnicas de fotografía para principiantes",
+      "content": "Domina los fundamentos de la fotografía digital. Composición, iluminación y edición básica.",
+      "category": "Fotografía",
+      "tags": ["photography", "tutorial", "composition", "lighting", "digital"],
+      "author": "Sofia Mendoza",
+      "date": "2025-01-09"
+    },
+    {
+      "id": 8,
+      "title": "Recetas saludables para una semana completa",
+      "content": "Planifica tus comidas con estas deliciosas y nutritivas recetas. Opciones para desayuno, almuerzo y cena.",
+      "category": "Cocina",
+      "tags": [
+        "healthy-recipes",
+        "nutrition",
+        "meal-planning",
+        "wellness",
+        "cooking"
+      ],
+      "author": "Roberto Silva",
+      "date": "2025-01-08"
+    },
+    {
+      "id": 9,
+      "title": "Entrenamiento en casa: Rutina sin equipos",
+      "content": "Mantente en forma desde casa con estos ejercicios efectivos que no requieren equipos especiales.",
+      "category": "Deportes",
+      "tags": ["fitness", "home-workout", "exercise", "health", "bodyweight"],
+      "author": "Patricia Jiménez",
+      "date": "2025-01-07"
+    },
+    {
+      "id": 10,
+      "title": "Angular vs React: ¿Cuál elegir en 2025?",
+      "content": "Comparativa detallada entre los dos frameworks más populares. Ventajas, desventajas y casos de uso.",
+      "category": "Programación",
+      "tags": [
+        "angular",
+        "react",
+        "comparison",
+        "web-development",
+        "frameworks"
+      ],
+      "author": "Miguel Torres",
+      "date": "2025-01-06"
+    },
+    {
+      "id": 11,
+      "title": "Ciberseguridad: Protege tus datos personales",
+      "content": "Aprende las mejores prácticas para mantener segura tu información en el mundo digital.",
+      "category": "Tecnología",
+      "tags": [
+        "cybersecurity",
+        "privacy",
+        "data-protection",
+        "security",
+        "digital-safety"
+      ],
+      "author": "Laura Morales",
+      "date": "2025-01-05"
+    },
+    {
+      "id": 12,
+      "title": "Minimalismo digital: Simplifica tu vida tech",
+      "content": "Reduce el ruido digital y mejora tu bienestar con estos consejos prácticos de minimalismo tecnológico.",
+      "category": "Lifestyle",
+      "tags": [
+        "minimalism",
+        "digital-wellness",
+        "productivity",
+        "lifestyle",
+        "technology"
+      ],
+      "author": "Andrés Vega",
+      "date": "2025-01-04"
+    },
+    {
+      "id": 13,
+      "title": "Blockchain explicado de forma sencilla",
+      "content": "Entiende los conceptos básicos de la tecnología blockchain y sus aplicaciones en el mundo real.",
+      "category": "Tecnología",
+      "tags": [
+        "blockchain",
+        "cryptocurrency",
+        "decentralization",
+        "technology",
+        "innovation"
+      ],
+      "author": "Carmen Herrera",
+      "date": "2025-01-03"
+    },
+    {
+      "id": 14,
+      "title": "Diseño UX/UI: Principios fundamentales",
+      "content": "Aprende los fundamentos del diseño de experiencia e interfaz de usuario para crear productos digitales exitosos.",
+      "category": "Diseño",
+      "tags": [
+        "ux-design",
+        "ui-design",
+        "user-experience",
+        "design",
+        "usability"
+      ],
+      "author": "Fernando Castro",
+      "date": "2025-01-02"
+    },
+    {
+      "id": 15,
+      "title": "Inteligencia Artificial en la vida cotidiana",
+      "content": "Descubre cómo la IA está transformando nuestro día a día, desde asistentes virtuales hasta recomendaciones personalizadas.",
+      "category": "Tecnología",
+      "tags": [
+        "artificial-intelligence",
+        "machine-learning",
+        "automation",
+        "technology",
+        "innovation"
+      ],
+      "author": "Lucía Ramírez",
+      "date": "2025-01-01"
+    },
+    {
+      "id": 16,
+      "title": "Emprendimiento digital: De la idea al lanzamiento",
+      "content": "Guía paso a paso para convertir tu idea en un negocio digital exitoso. Estrategias, herramientas y consejos prácticos.",
+      "category": "Negocios",
+      "tags": [
+        "entrepreneurship",
+        "startup",
+        "business",
+        "digital-marketing",
+        "innovation"
+      ],
+      "author": "Diego Romero",
+      "date": "2024-12-31"
+    },
+    {
+      "id": 17,
+      "title": "Node.js y Express: Construye tu primera API",
+      "content": "Tutorial completo para crear una API REST usando Node.js y Express. Desde la configuración hasta el despliegue.",
+      "category": "Programación",
+      "tags": ["nodejs", "express", "api", "backend", "tutorial"],
+      "author": "Natalia Guerrero",
+      "date": "2024-12-30"
+    },
+    {
+      "id": 18,
+      "title": "Tendencias de moda sostenible 2025",
+      "content": "Explora las últimas tendencias en moda ética y sostenible. Marcas, materiales y consejos para un guardarropa responsable.",
+      "category": "Moda",
+      "tags": [
+        "sustainable-fashion",
+        "eco-friendly",
+        "ethical-fashion",
+        "trends",
+        "sustainability"
+      ],
+      "author": "Valentina Soto",
+      "date": "2024-12-29"
+    },
+    {
+      "id": 19,
+      "title": "Python para análisis de datos: Guía práctica",
+      "content": "Aprende a usar Python para análisis de datos con pandas, numpy y matplotlib. Proyectos reales incluidos.",
+      "category": "Programación",
+      "tags": ["python", "data-analysis", "pandas", "numpy", "data-science"],
+      "author": "Gabriel Mendez",
+      "date": "2024-12-28"
+    },
+    {
+      "id": 20,
+      "title": "Salud mental en la era digital",
+      "content": "Estrategias para mantener un equilibrio mental saludable en un mundo hiperconectado. Bienestar digital y mindfulness.",
+      "category": "Salud",
+      "tags": [
+        "mental-health",
+        "digital-wellness",
+        "mindfulness",
+        "wellness",
+        "self-care"
+      ],
+      "author": "Alejandra Moreno",
+      "date": "2024-12-27"
+    },
+    {
+      "id": 21,
+      "title": "Cloud Computing: Ventajas y desafíos",
+      "content": "Análisis completo de la computación en la nube. Servicios, proveedores y mejores prácticas para empresas.",
+      "category": "Tecnología",
+      "tags": [
+        "cloud-computing",
+        "aws",
+        "azure",
+        "infrastructure",
+        "scalability"
+      ],
+      "author": "Ricardo Flores",
+      "date": "2024-12-26"
+    },
+    {
+      "id": 22,
+      "title": "Cocina italiana tradicional: Recetas auténticas",
+      "content": "Descubre los secretos de la cocina italiana con recetas tradicionales transmitidas por generaciones.",
+      "category": "Cocina",
+      "tags": [
+        "italian-cuisine",
+        "traditional-recipes",
+        "pasta",
+        "cooking",
+        "authentic"
+      ],
+      "author": "Isabella Romano",
+      "date": "2024-12-25"
+    },
+    {
+      "id": 23,
+      "title": "SEO en 2025: Estrategias que funcionan",
+      "content": "Técnicas actualizadas de SEO para mejorar tu posicionamiento. Desde keywords hasta experiencia de usuario.",
+      "category": "Marketing",
+      "tags": [
+        "seo",
+        "search-optimization",
+        "content-marketing",
+        "digital-marketing",
+        "google"
+      ],
+      "author": "Joaquín Vargas",
+      "date": "2024-12-24"
+    },
+    {
+      "id": 24,
+      "title": "DevOps: Automatización y mejores prácticas",
+      "content": "Implementa DevOps en tu organización. Herramientas, pipelines CI/CD y cultura de colaboración.",
+      "category": "Programación",
+      "tags": ["devops", "ci-cd", "automation", "deployment", "infrastructure"],
+      "author": "Mónica Restrepo",
+      "date": "2024-12-23"
+    },
+    {
+      "id": 25,
+      "title": "Arte contemporáneo: Movimientos actuales",
+      "content": "Explora las corrientes artísticas más influyentes del siglo XXI. Artistas, técnicas y reflexiones críticas.",
+      "category": "Arte",
+      "tags": [
+        "contemporary-art",
+        "art-movements",
+        "modern-art",
+        "culture",
+        "creativity"
+      ],
+      "author": "Arturo Delgado",
+      "date": "2024-12-22"
+    },
+    {
+      "id": 26,
+      "title": "Inversiones inteligentes para principiantes",
+      "content": "Guía básica para comenzar a invertir. Estrategias, riesgos y herramientas para construir tu patrimonio.",
+      "category": "Finanzas",
+      "tags": [
+        "investing",
+        "financial-planning",
+        "portfolio",
+        "wealth-building",
+        "finance"
+      ],
+      "author": "Beatriz Aguirre",
+      "date": "2024-12-21"
+    },
+    {
+      "id": 27,
+      "title": "Docker y contenedores: Guía completa",
+      "content": "Aprende a usar Docker para desarrollar y desplegar aplicaciones de manera eficiente y escalable.",
+      "category": "Programación",
+      "tags": [
+        "docker",
+        "containers",
+        "microservices",
+        "deployment",
+        "orchestration"
+      ],
+      "author": "Sebastián Ortiz",
+      "date": "2024-12-20"
+    },
+    {
+      "id": 28,
+      "title": "Fotografía de naturaleza: Captura la belleza silvestre",
+      "content": "Técnicas especializadas para fotografiar paisajes y vida silvestre. Equipos recomendados y consejos de campo.",
+      "category": "Fotografía",
+      "tags": [
+        "nature-photography",
+        "wildlife",
+        "landscape",
+        "outdoor",
+        "camera-techniques"
+      ],
+      "author": "Camila Torres",
+      "date": "2024-12-19"
+    },
+    {
+      "id": 29,
+      "title": "Psicología positiva: Cultiva tu bienestar",
+      "content": "Principios de psicología positiva para mejorar tu calidad de vida. Gratitud, fortalezas y felicidad auténtica.",
+      "category": "Psicología",
+      "tags": [
+        "positive-psychology",
+        "wellbeing",
+        "happiness",
+        "mental-health",
+        "self-improvement"
+      ],
+      "author": "Paulina Silva",
+      "date": "2024-12-18"
+    },
+    {
+      "id": 30,
+      "title": "Realidad Virtual: El futuro del entretenimiento",
+      "content": "Explora las últimas innovaciones en VR. Juegos, aplicaciones educativas y experiencias inmersivas.",
+      "category": "Tecnología",
+      "tags": [
+        "virtual-reality",
+        "vr-gaming",
+        "immersive-tech",
+        "entertainment",
+        "innovation"
+      ],
+      "author": "Tomás Herrera",
+      "date": "2024-12-17"
+    },
+    {
+      "id": 31,
+      "title": "Jardinería urbana: Verde en espacios pequeños",
+      "content": "Crea tu oasis verde en la ciudad. Plantas apropiadas, técnicas de cultivo y diseño de jardines verticales.",
+      "category": "Jardinería",
+      "tags": [
+        "urban-gardening",
+        "vertical-gardens",
+        "plants",
+        "sustainability",
+        "green-living"
+      ],
+      "author": "Esperanza Morales",
+      "date": "2024-12-16"
+    },
+    {
+      "id": 32,
+      "title": "TypeScript: JavaScript con superpoderes",
+      "content": "Aprende TypeScript para escribir código más robusto y mantenible. Tipos, interfaces y mejores prácticas.",
+      "category": "Programación",
+      "tags": [
+        "typescript",
+        "javascript",
+        "type-safety",
+        "web-development",
+        "programming"
+      ],
+      "author": "Rodrigo Peña",
+      "date": "2024-12-15"
+    },
+    {
+      "id": 33,
+      "title": "Música electrónica: Producción desde casa",
+      "content": "Guía para producir música electrónica con herramientas accesibles. Software, técnicas y consejos creativos.",
+      "category": "Música",
+      "tags": [
+        "electronic-music",
+        "music-production",
+        "daw",
+        "creativity",
+        "home-studio"
+      ],
+      "author": "Luna Castillo",
+      "date": "2024-12-14"
+    },
+    {
+      "id": 34,
+      "title": "Arquitectura sostenible: Diseño para el futuro",
+      "content": "Principios de arquitectura verde. Materiales ecológicos, eficiencia energética y diseño bioclimático.",
+      "category": "Arquitectura",
+      "tags": [
+        "sustainable-architecture",
+        "green-building",
+        "eco-design",
+        "renewable-energy",
+        "efficiency"
+      ],
+      "author": "Federico Molina",
+      "date": "2024-12-13"
+    },
+    {
+      "id": 35,
+      "title": "E-commerce: Estrategias de venta online",
+      "content": "Construye tu tienda online exitosa. Plataformas, marketing digital y optimización de conversiones.",
+      "category": "E-commerce",
+      "tags": [
+        "ecommerce",
+        "online-sales",
+        "digital-marketing",
+        "conversion-optimization",
+        "business"
+      ],
+      "author": "Violeta Ramírez",
+      "date": "2024-12-12"
+    },
+    {
+      "id": 36,
+      "title": "Astronomía para aficionados: Observación nocturna",
+      "content": "Descubre los secretos del cosmos. Equipos básicos, eventos astronómicos y guías de observación.",
+      "category": "Astronomía",
+      "tags": ["astronomy", "stargazing", "telescope", "cosmos", "space"],
+      "author": "Esteban Guerrero",
+      "date": "2024-12-11"
+    },
+    {
+      "id": 37,
+      "title": "Trabajo remoto: Productividad y bienestar",
+      "content": "Optimiza tu trabajo desde casa. Herramientas, rutinas y estrategias para mantener el equilibrio.",
+      "category": "Remote Work",
+      "tags": [
+        "remote-work",
+        "productivity",
+        "work-life-balance",
+        "home-office",
+        "digital-nomad"
+      ],
+      "author": "Marlene Vázquez",
+      "date": "2024-12-10"
+    },
+    {
+      "id": 38,
+      "title": "Gaming: Los mejores juegos indie de 2024",
+      "content": "Descubre joyas ocultas del gaming independiente. Reseñas, recomendaciones y entrevistas con desarrolladores.",
+      "category": "Gaming",
+      "tags": [
+        "indie-games",
+        "gaming",
+        "game-reviews",
+        "entertainment",
+        "creativity"
+      ],
+      "author": "Iván Mendoza",
+      "date": "2024-12-09"
+    },
+    {
+      "id": 39,
+      "title": "Criptomonedas: Guía para principiantes",
+      "content": "Entiende el mundo de las criptomonedas. Bitcoin, Ethereum, wallets y trading básico.",
+      "category": "Blockchain",
+      "tags": [
+        "cryptocurrency",
+        "bitcoin",
+        "ethereum",
+        "blockchain",
+        "digital-currency"
+      ],
+      "author": "Silvia Moreno",
+      "date": "2024-12-08"
+    },
+    {
+      "id": 40,
+      "title": "Mindfulness: Meditación en la vida diaria",
+      "content": "Integra la atención plena en tu rutina. Técnicas de meditación, respiración y presencia consciente.",
+      "category": "Meditación",
+      "tags": [
+        "mindfulness",
+        "meditation",
+        "stress-relief",
+        "mental-health",
+        "well-being"
+      ],
+      "author": "Aurelio Santos",
+      "date": "2024-12-07"
+    },
+    {
+      "id": 41,
+      "title": "Vue.js: Framework progresivo para principiantes",
+      "content": "Aprende Vue.js desde cero. Componentes, directivas y gestión de estado con este framework intuitivo.",
+      "category": "Programación",
+      "tags": ["vuejs", "javascript", "frontend", "components", "spa"],
+      "author": "Celeste Ruiz",
+      "date": "2024-12-06"
+    },
+    {
+      "id": 42,
+      "title": "Sostenibilidad empresarial: Negocio responsable",
+      "content": "Implementa prácticas sostenibles en tu empresa. Beneficios económicos y ambientales de la responsabilidad corporativa.",
+      "category": "Sostenibilidad",
+      "tags": [
+        "corporate-sustainability",
+        "green-business",
+        "environmental-responsibility",
+        "social-impact",
+        "esg"
+      ],
+      "author": "Gonzalo Herrera",
+      "date": "2024-12-05"
+    },
+    {
+      "id": 43,
+      "title": "Desarrollo móvil con React Native",
+      "content": "Crea aplicaciones móviles multiplataforma con React Native. Configuración, componentes y despliegue.",
+      "category": "Mobile Development",
+      "tags": [
+        "react-native",
+        "mobile-development",
+        "cross-platform",
+        "ios",
+        "android"
+      ],
+      "author": "Marina López",
+      "date": "2024-12-04"
+    },
+    {
+      "id": 44,
+      "title": "Historia del arte digital: De los píxeles al NFT",
+      "content": "Recorrido por la evolución del arte digital. Pioneros, técnicas y el impacto de los NFTs en el mercado artístico.",
+      "category": "Arte",
+      "tags": ["digital-art", "nft", "crypto-art", "art-history", "technology"],
+      "author": "Octavio Delgado",
+      "date": "2024-12-03"
+    },
+    {
+      "id": 45,
+      "title": "Nutrición deportiva: Alimenta tu rendimiento",
+      "content": "Optimiza tu alimentación para el deporte. Macronutrientes, hidratación y suplementación inteligente.",
+      "category": "Nutrición",
+      "tags": [
+        "sports-nutrition",
+        "athletic-performance",
+        "diet",
+        "supplements",
+        "hydration"
+      ],
+      "author": "Daniela Castro",
+      "date": "2024-12-02"
+    },
+    {
+      "id": 46,
+      "title": "IoT: Internet de las cosas en el hogar",
+      "content": "Transforma tu casa en un hogar inteligente. Dispositivos IoT, automatización y seguridad conectada.",
+      "category": "IoT",
+      "tags": [
+        "iot",
+        "smart-home",
+        "automation",
+        "connected-devices",
+        "technology"
+      ],
+      "author": "Fabián Torres",
+      "date": "2024-12-01"
+    },
+    {
+      "id": 47,
+      "title": "Podcasting: Crea tu show desde cero",
+      "content": "Guía completa para crear y monetizar tu podcast. Equipos, plataformas y estrategias de crecimiento.",
+      "category": "Música",
+      "tags": [
+        "podcasting",
+        "audio-content",
+        "content-creation",
+        "monetization",
+        "broadcasting"
+      ],
+      "author": "Paloma Jiménez",
+      "date": "2024-11-30"
+    },
+    {
+      "id": 48,
+      "title": "Filosofía moderna: Pensadores contemporáneos",
+      "content": "Explora las ideas filosóficas que moldean nuestro tiempo. Ética, existencialismo y filosofía de la mente.",
+      "category": "Filosofía",
+      "tags": [
+        "modern-philosophy",
+        "ethics",
+        "existentialism",
+        "consciousness",
+        "critical-thinking"
+      ],
+      "author": "Maximiliano Vega",
+      "date": "2024-11-29"
+    },
+    {
+      "id": 49,
+      "title": "Yoga para principiantes: Encuentra tu práctica",
+      "content": "Inicia tu journey en el yoga. Posturas básicas, respiración y filosofía para una práctica integral.",
+      "category": "Yoga",
+      "tags": ["yoga", "meditation", "flexibility", "mindfulness", "wellness"],
+      "author": "Serenity Flores",
+      "date": "2024-11-28"
+    },
+    {
+      "id": 50,
+      "title": "GraphQL vs REST: ¿Cuál elegir?",
+      "content": "Comparativa técnica entre GraphQL y REST. Ventajas, casos de uso y consideraciones de implementación.",
+      "category": "Programación",
+      "tags": ["graphql", "rest-api", "backend", "api-design", "data-fetching"],
+      "author": "Emilio Vargas",
+      "date": "2024-11-27"
+    },
+    {
+      "id": 51,
+      "title": "Svelte: El framework que está revolucionando el frontend",
+      "content": "Descubre Svelte, el compilador que genera código vanilla JavaScript optimizado. Sintaxis simple y rendimiento excepcional.",
+      "category": "Programación",
+      "tags": [
+        "svelte",
+        "frontend",
+        "compiler",
+        "performance",
+        "web-development"
+      ],
+      "author": "Carla Núñez",
+      "date": "2024-11-26"
+    },
+    {
+      "id": 52,
+      "title": "Inteligencia Emocional: Clave del liderazgo moderno",
+      "content": "Desarrolla tu inteligencia emocional para liderar equipos efectivamente. Empatía, autorregulación y habilidades sociales.",
+      "category": "Liderazgo",
+      "tags": [
+        "emotional-intelligence",
+        "leadership",
+        "team-management",
+        "communication",
+        "soft-skills"
+      ],
+      "author": "Alberto Ramírez",
+      "date": "2024-11-25"
+    },
+    {
+      "id": 53,
+      "title": "Fotografía urbana: Captura la esencia de la ciudad",
+      "content": "Técnicas para fotografiar arquitectura, street art y momentos urbanos. Composición, luz natural y storytelling visual.",
+      "category": "Fotografía",
+      "tags": [
+        "urban-photography",
+        "street-photography",
+        "architecture",
+        "cityscape",
+        "visual-storytelling"
+      ],
+      "author": "Inés Morales",
+      "date": "2024-11-24"
+    },
+    {
+      "id": 54,
+      "title": "Fintech: La revolución de los servicios financieros",
+      "content": "Cómo la tecnología está transformando las finanzas. Pagos digitales, préstamos P2P y robo-advisors.",
+      "category": "Finanzas",
+      "tags": [
+        "fintech",
+        "digital-payments",
+        "blockchain",
+        "financial-innovation",
+        "banking"
+      ],
+      "author": "Héctor Silva",
+      "date": "2024-11-23"
+    },
+    {
+      "id": 55,
+      "title": "Psicología del color en el diseño digital",
+      "content": "Utiliza el color estratégicamente en tus diseños. Teoría del color, psicología y aplicaciones prácticas en UX/UI.",
+      "category": "Diseño",
+      "tags": [
+        "color-psychology",
+        "design-theory",
+        "branding",
+        "ux-design",
+        "visual-design"
+      ],
+      "author": "Verónica Castro",
+      "date": "2024-11-22"
+    },
+    {
+      "id": 56,
+      "title": "Kotlin para desarrollo Android: Guía esencial",
+      "content": "Aprende Kotlin, el lenguaje oficial para Android. Sintaxis moderna, corrutinas y mejores prácticas.",
+      "category": "Mobile Development",
+      "tags": [
+        "kotlin",
+        "android",
+        "mobile-development",
+        "coroutines",
+        "programming"
+      ],
+      "author": "Raúl Mendoza",
+      "date": "2024-11-21"
+    },
+    {
+      "id": 57,
+      "title": "Escritura creativa: Desbloquea tu imaginación",
+      "content": "Técnicas para despertar tu creatividad literaria. Ejercicios de escritura, desarrollo de personajes y estructura narrativa.",
+      "category": "Literatura",
+      "tags": [
+        "creative-writing",
+        "storytelling",
+        "character-development",
+        "narrative",
+        "creativity"
+      ],
+      "author": "Esperanza Luna",
+      "date": "2024-11-20"
+    },
+    {
+      "id": 58,
+      "title": "Biomimética: La naturaleza como fuente de innovación",
+      "content": "Descubre cómo la naturaleza inspira soluciones tecnológicas. Ejemplos fascinantes de biomimética en acción.",
+      "category": "Ciencia",
+      "tags": [
+        "biomimetics",
+        "innovation",
+        "nature",
+        "technology",
+        "sustainability"
+      ],
+      "author": "Dr. Rafael Torres",
+      "date": "2024-11-19"
+    },
+    {
+      "id": 59,
+      "title": "Marketing de contenidos: Estrategias que convierten",
+      "content": "Crea contenido que conecte con tu audiencia y genere resultados. Storytelling, SEO y distribución multicanal.",
+      "category": "Marketing",
+      "tags": [
+        "content-marketing",
+        "storytelling",
+        "seo",
+        "audience-engagement",
+        "conversion"
+      ],
+      "author": "Carmen Vega",
+      "date": "2024-11-18"
+    },
+    {
+      "id": 60,
+      "title": "Swift y SwiftUI: Desarrollo iOS moderno",
+      "content": "Construye aplicaciones iOS nativas con Swift y SwiftUI. Programación declarativa y mejores prácticas de Apple.",
+      "category": "Mobile Development",
+      "tags": ["swift", "swiftui", "ios", "apple", "declarative-ui"],
+      "author": "Joaquín Herrera",
+      "date": "2024-11-17"
+    },
+    {
+      "id": 61,
+      "title": "Arqueología digital: Preservando el patrimonio cultural",
+      "content": "Tecnologías para documentar y preservar sitios arqueológicos. Escaneado 3D, realidad virtual y archivos digitales.",
+      "category": "Arqueología",
+      "tags": [
+        "digital-archaeology",
+        "3d-scanning",
+        "cultural-heritage",
+        "preservation",
+        "virtual-reality"
+      ],
+      "author": "Dra. Patricia Díaz",
+      "date": "2024-11-16"
+    },
+    {
+      "id": 62,
+      "title": "Rust: Programación de sistemas segura y eficiente",
+      "content": "Aprende Rust, el lenguaje que combina velocidad y seguridad. Memory safety, concurrencia y casos de uso.",
+      "category": "Programación",
+      "tags": [
+        "rust",
+        "systems-programming",
+        "memory-safety",
+        "performance",
+        "concurrency"
+      ],
+      "author": "Marcos Rodríguez",
+      "date": "2024-11-15"
+    },
+    {
+      "id": 63,
+      "title": "Agricultura vertical: El futuro de la alimentación",
+      "content": "Cultivos en espacios reducidos con máximo rendimiento. Hidroponía, LED y sostenibilidad urbana.",
+      "category": "Agricultura",
+      "tags": [
+        "vertical-farming",
+        "hydroponics",
+        "urban-agriculture",
+        "sustainability",
+        "food-security"
+      ],
+      "author": "Elena Fernández",
+      "date": "2024-11-14"
+    },
+    {
+      "id": 64,
+      "title": "Gestión del tiempo: Técnicas para ser más productivo",
+      "content": "Domina tu tiempo con métodos probados. Pomodoro, GTD, time blocking y eliminación de distracciones.",
+      "category": "Productividad",
+      "tags": ["time-management", "productivity", "pomodoro", "gtd", "focus"],
+      "author": "Roberto Jiménez",
+      "date": "2024-11-13"
+    },
+    {
+      "id": 65,
+      "title": "Edge Computing: Procesamiento en el límite",
+      "content": "Comprende la computación en el borde. Latencia reducida, IoT y aplicaciones de tiempo real.",
+      "category": "Tecnología",
+      "tags": [
+        "edge-computing",
+        "iot",
+        "latency",
+        "real-time",
+        "distributed-systems"
+      ],
+      "author": "Sandra López",
+      "date": "2024-11-12"
+    },
+    {
+      "id": 66,
+      "title": "Alimentación plant-based: Nutrición y recetas",
+      "content": "Transición hacia una dieta basada en plantas. Beneficios nutricionales, planificación de comidas y recetas deliciosas.",
+      "category": "Nutrición",
+      "tags": [
+        "plant-based",
+        "nutrition",
+        "vegan-recipes",
+        "health",
+        "sustainability"
+      ],
+      "author": "Claudia Moreno",
+      "date": "2024-11-11"
+    },
+    {
+      "id": 67,
+      "title": "WebAssembly: Rendimiento nativo en el navegador",
+      "content": "Ejecuta código de alto rendimiento en el navegador con WebAssembly. Casos de uso, herramientas y optimización.",
+      "category": "Programación",
+      "tags": ["webassembly", "wasm", "performance", "browser", "native-speed"],
+      "author": "Felipe Castro",
+      "date": "2024-11-10"
+    },
+    {
+      "id": 68,
+      "title": "Terapia con animales: Beneficios para la salud mental",
+      "content": "Descubre cómo los animales ayudan en procesos terapéuticos. Evidencia científica y aplicaciones clínicas.",
+      "category": "Salud",
+      "tags": [
+        "animal-therapy",
+        "mental-health",
+        "healing",
+        "therapy",
+        "wellbeing"
+      ],
+      "author": "Dra. Ana Ruiz",
+      "date": "2024-11-09"
+    },
+    {
+      "id": 69,
+      "title": "Blockchain en la cadena de suministro",
+      "content": "Revoluciona la trazabilidad con blockchain. Transparencia, seguridad y eficiencia en la logística global.",
+      "category": "Blockchain",
+      "tags": [
+        "blockchain",
+        "supply-chain",
+        "traceability",
+        "logistics",
+        "transparency"
+      ],
+      "author": "Miguel Santos",
+      "date": "2024-11-08"
+    },
+    {
+      "id": 70,
+      "title": "Diseño de experiencias inmersivas con AR/VR",
+      "content": "Crea experiencias memorables con realidad aumentada y virtual. Principios de diseño y casos de uso innovadores.",
+      "category": "Diseño",
+      "tags": [
+        "ar-vr",
+        "immersive-design",
+        "user-experience",
+        "spatial-computing",
+        "interaction-design"
+      ],
+      "author": "Lucía Vargas",
+      "date": "2024-11-07"
+    },
+    {
+      "id": 71,
+      "title": "Go: Programación concurrente simplificada",
+      "content": "Aprende Go, el lenguaje de Google para sistemas distribuidos. Goroutines, channels y patrones de concurrencia.",
+      "category": "Programación",
+      "tags": [
+        "golang",
+        "concurrency",
+        "distributed-systems",
+        "goroutines",
+        "microservices"
+      ],
+      "author": "Andrés Silva",
+      "date": "2024-11-06"
+    },
+    {
+      "id": 72,
+      "title": "Neuromarketing: La ciencia de la persuasión",
+      "content": "Aplica neurociencia al marketing. Decisiones inconscientes, triggers emocionales y optimización de conversiones.",
+      "category": "Marketing",
+      "tags": [
+        "neuromarketing",
+        "consumer-psychology",
+        "persuasion",
+        "neuroscience",
+        "conversion-optimization"
+      ],
+      "author": "Valentina Torres",
+      "date": "2024-11-05"
+    },
+    {
+      "id": 73,
+      "title": "Computación cuántica: El futuro de la computación",
+      "content": "Comprende los fundamentos de la computación cuántica. Qubits, superposición y aplicaciones revolucionarias.",
+      "category": "Tecnología",
+      "tags": [
+        "quantum-computing",
+        "qubits",
+        "superposition",
+        "quantum-algorithms",
+        "future-tech"
+      ],
+      "author": "Dr. Eduardo Morales",
+      "date": "2024-11-04"
+    },
+    {
+      "id": 74,
+      "title": "Arte terapéutico: Sanación a través de la creatividad",
+      "content": "Explora el poder sanador del arte. Técnicas, beneficios terapéuticos y aplicaciones en diferentes poblaciones.",
+      "category": "Arte",
+      "tags": [
+        "art-therapy",
+        "creative-healing",
+        "mental-health",
+        "expression",
+        "therapy"
+      ],
+      "author": "Isabella Romero",
+      "date": "2024-11-03"
+    },
+    {
+      "id": 75,
+      "title": "Microservicios con Spring Boot",
+      "content": "Arquitectura de microservicios en Java. Spring Boot, Docker, service discovery y patrones de comunicación.",
+      "category": "Programación",
+      "tags": [
+        "microservices",
+        "spring-boot",
+        "java",
+        "distributed-architecture",
+        "api-gateway"
+      ],
+      "author": "Gabriel Mendoza",
+      "date": "2024-11-02"
+    },
+    {
+      "id": 76,
+      "title": "Permacultura: Diseño sostenible para la vida",
+      "content": "Principios de permacultura para crear sistemas regenerativos. Agricultura sostenible y vida en armonía con la naturaleza.",
+      "category": "Sostenibilidad",
+      "tags": [
+        "permaculture",
+        "sustainable-design",
+        "regenerative-agriculture",
+        "ecology",
+        "self-sufficiency"
+      ],
+      "author": "María Elena Costa",
+      "date": "2024-11-01"
+    },
+    {
+      "id": 77,
+      "title": "Machine Learning con TensorFlow",
+      "content": "Implementa modelos de ML con TensorFlow. Redes neuronales, entrenamiento y despliegue en producción.",
+      "category": "Machine Learning",
+      "tags": [
+        "tensorflow",
+        "neural-networks",
+        "deep-learning",
+        "model-training",
+        "ai"
+      ],
+      "author": "Diego Herrera",
+      "date": "2024-10-31"
+    },
+    {
+      "id": 78,
+      "title": "Biohacking: Optimiza tu biología personal",
+      "content": "Técnicas científicas para mejorar tu rendimiento físico y mental. Nutrición, sueño, ejercicio y seguimiento de datos.",
+      "category": "Salud",
+      "tags": [
+        "biohacking",
+        "optimization",
+        "quantified-self",
+        "performance",
+        "wellness"
+      ],
+      "author": "Cristina Vega",
+      "date": "2024-10-30"
+    },
+    {
+      "id": 79,
+      "title": "Flutter: Desarrollo multiplataforma con Dart",
+      "content": "Crea aplicaciones nativas para iOS y Android con Flutter. Widgets, estado y arquitectura de aplicaciones.",
+      "category": "Mobile Development",
+      "tags": ["flutter", "dart", "cross-platform", "mobile-ui", "google"],
+      "author": "Javier Ruiz",
+      "date": "2024-10-29"
+    },
+    {
+      "id": 80,
+      "title": "Economía circular: Reducir, reutilizar, regenerar",
+      "content": "Principios de economía circular para un futuro sostenible. Casos de éxito y estrategias de implementación.",
+      "category": "Sostenibilidad",
+      "tags": [
+        "circular-economy",
+        "sustainability",
+        "waste-reduction",
+        "regenerative-business",
+        "green-economy"
+      ],
+      "author": "Sofía Delgado",
+      "date": "2024-10-28"
+    },
+    {
+      "id": 81,
+      "title": "Xamarin: Desarrollo móvil con .NET",
+      "content": "Desarrolla apps móviles con C# y .NET. Xamarin.Forms, MVVM y integración con servicios nativos.",
+      "category": "Mobile Development",
+      "tags": [
+        "xamarin",
+        "dotnet",
+        "csharp",
+        "mobile-development",
+        "microsoft"
+      ],
+      "author": "Ricardo Moreno",
+      "date": "2024-10-27"
+    },
+    {
+      "id": 82,
+      "title": "Terapias alternativas: Medicina integrativa moderna",
+      "content": "Explora enfoques holísticos de la salud. Acupuntura, homeopatía, fitoterapia y medicina tradicional.",
+      "category": "Salud",
+      "tags": [
+        "alternative-medicine",
+        "holistic-health",
+        "integrative-medicine",
+        "natural-healing",
+        "wellness"
+      ],
+      "author": "Dra. Carmen López",
+      "date": "2024-10-26"
+    },
+    {
+      "id": 83,
+      "title": "GraphQL con Apollo: APIs eficientes",
+      "content": "Construye APIs GraphQL escalables con Apollo Server. Resolvers, caching y optimización de queries.",
+      "category": "Programación",
+      "tags": [
+        "graphql",
+        "apollo",
+        "api-development",
+        "caching",
+        "query-optimization"
+      ],
+      "author": "Tomás Silva",
+      "date": "2024-10-25"
+    },
+    {
+      "id": 84,
+      "title": "Realidad aumentada en educación",
+      "content": "Revoluciona el aprendizaje con AR. Experiencias inmersivas, visualización 3D y nuevas metodologías pedagógicas.",
+      "category": "Educación",
+      "tags": [
+        "augmented-reality",
+        "education",
+        "immersive-learning",
+        "3d-visualization",
+        "pedagogy"
+      ],
+      "author": "Prof. Ana Guerrero",
+      "date": "2024-10-24"
+    },
+    {
+      "id": 85,
+      "title": "Deno: Runtime moderno para JavaScript/TypeScript",
+      "content": "Descubre Deno, la alternativa segura a Node.js. TypeScript nativo, permisos granulares y módulos ES.",
+      "category": "Programación",
+      "tags": ["deno", "typescript", "javascript", "runtime", "security"],
+      "author": "Laura Castillo",
+      "date": "2024-10-23"
+    },
+    {
+      "id": 86,
+      "title": "Mindfulness corporativo: Bienestar en el trabajo",
+      "content": "Implementa mindfulness en tu organización. Reducción de estrés, mejora del foco y cultura empresarial saludable.",
+      "category": "Bienestar",
+      "tags": [
+        "corporate-mindfulness",
+        "workplace-wellness",
+        "stress-reduction",
+        "focus",
+        "company-culture"
+      ],
+      "author": "Patricia Jiménez",
+      "date": "2024-10-22"
+    },
+    {
+      "id": 87,
+      "title": "Energías renovables: Tecnologías del futuro",
+      "content": "Innovaciones en energía solar, eólica y almacenamiento. Tendencias tecnológicas y impacto ambiental.",
+      "category": "Energía",
+      "tags": [
+        "renewable-energy",
+        "solar-power",
+        "wind-energy",
+        "energy-storage",
+        "clean-tech"
+      ],
+      "author": "Ing. Manuel Torres",
+      "date": "2024-10-21"
+    },
+    {
+      "id": 88,
+      "title": "Testing automatizado con Cypress",
+      "content": "Automatiza las pruebas de tu aplicación web con Cypress. E2E testing, debugging y CI/CD integration.",
+      "category": "Testing",
+      "tags": [
+        "cypress",
+        "e2e-testing",
+        "test-automation",
+        "debugging",
+        "ci-cd"
+      ],
+      "author": "Carlos Mendoza",
+      "date": "2024-10-20"
+    },
+    {
+      "id": 89,
+      "title": "Comunicación no violenta: Relaciones saludables",
+      "content": "Mejora tus relaciones con comunicación empática. Técnicas de escucha activa, asertividad y resolución de conflictos.",
+      "category": "Comunicación",
+      "tags": [
+        "nonviolent-communication",
+        "empathy",
+        "active-listening",
+        "conflict-resolution",
+        "relationships"
+      ],
+      "author": "Mónica Vargas",
+      "date": "2024-10-19"
+    },
+    {
+      "id": 90,
+      "title": "JAMstack: Arquitectura web moderna",
+      "content": "Construye sitios web rápidos y seguros con JAMstack. JavaScript, APIs y Markup pre-construido.",
+      "category": "Web Development",
+      "tags": [
+        "jamstack",
+        "static-sites",
+        "serverless",
+        "performance",
+        "security"
+      ],
+      "author": "Fernando Ruiz",
+      "date": "2024-10-18"
+    },
+    {
+      "id": 91,
+      "title": "Robótica educativa: Programación para niños",
+      "content": "Introduce a los niños en la robótica y programación. Herramientas educativas, proyectos prácticos y pensamiento computacional.",
+      "category": "Educación",
+      "tags": [
+        "educational-robotics",
+        "programming-for-kids",
+        "stem",
+        "computational-thinking",
+        "maker-education"
+      ],
+      "author": "Prof. Daniel Castro",
+      "date": "2024-10-17"
+    },
+    {
+      "id": 92,
+      "title": "Medicina personalizada: Tratamientos a medida",
+      "content": "La revolución de la medicina de precisión. Genómica, biomarcadores y terapias individualizadas.",
+      "category": "Medicina",
+      "tags": [
+        "personalized-medicine",
+        "genomics",
+        "precision-medicine",
+        "biomarkers",
+        "individualized-therapy"
+      ],
+      "author": "Dr. Alejandro Morales",
+      "date": "2024-10-16"
+    },
+    {
+      "id": 93,
+      "title": "Next.js 13: Desarrollo React avanzado",
+      "content": "Domina las nuevas características de Next.js 13. App Router, Server Components y optimizaciones de rendimiento.",
+      "category": "Web Development",
+      "tags": [
+        "nextjs",
+        "react",
+        "server-components",
+        "app-router",
+        "performance"
+      ],
+      "author": "Gabriela Silva",
+      "date": "2024-10-15"
+    },
+    {
+      "id": 94,
+      "title": "Psicoacústica: La ciencia del sonido y la percepción",
+      "content": "Explora cómo percibimos el sonido. Aplicaciones en audio, música y diseño de espacios acústicos.",
+      "category": "Ciencia",
+      "tags": [
+        "psychoacoustics",
+        "sound-perception",
+        "audio-engineering",
+        "acoustics",
+        "hearing"
+      ],
+      "author": "Dr. Roberto Luna",
+      "date": "2024-10-14"
+    },
+    {
+      "id": 95,
+      "title": "Serverless con AWS Lambda",
+      "content": "Arquitecturas serverless escalables con AWS Lambda. Event-driven programming, cost optimization y monitoring.",
+      "category": "Cloud Computing",
+      "tags": [
+        "serverless",
+        "aws-lambda",
+        "event-driven",
+        "cloud-architecture",
+        "cost-optimization"
+      ],
+      "author": "Elena Herrera",
+      "date": "2024-10-13"
+    },
+    {
+      "id": 96,
+      "title": "Agricultura regenerativa: Sanando la tierra",
+      "content": "Prácticas agrícolas que restauran los ecosistemas. Compostaje, rotación de cultivos y biodiversidad.",
+      "category": "Agricultura",
+      "tags": [
+        "regenerative-agriculture",
+        "soil-health",
+        "composting",
+        "crop-rotation",
+        "biodiversity"
+      ],
+      "author": "Ing. María Fernández",
+      "date": "2024-10-12"
+    },
+    {
+      "id": 97,
+      "title": "Astrofotografía: Capturando el cosmos",
+      "content": "Técnicas para fotografiar el cielo nocturno. Equipos especializados, configuraciones y procesamiento de imágenes.",
+      "category": "Fotografía",
+      "tags": [
+        "astrophotography",
+        "night-sky",
+        "telescope",
+        "image-processing",
+        "astronomy"
+      ],
+      "author": "Marco Delgado",
+      "date": "2024-10-11"
+    },
+    {
+      "id": 98,
+      "title": "Kubernetes: Orquestación de contenedores",
+      "content": "Gestiona aplicaciones containerizadas con Kubernetes. Pods, services, deployments y escalabilidad automática.",
+      "category": "DevOps",
+      "tags": [
+        "kubernetes",
+        "container-orchestration",
+        "pods",
+        "scaling",
+        "microservices"
+      ],
+      "author": "Sergio Moreno",
+      "date": "2024-10-10"
+    },
+    {
+      "id": 99,
+      "title": "Neuroplasticidad: El cerebro que se reinventa",
+      "content": "Descubre la capacidad del cerebro para cambiar y adaptarse. Aplicaciones en rehabilitación y aprendizaje.",
+      "category": "Neurociencia",
+      "tags": [
+        "neuroplasticity",
+        "brain-adaptation",
+        "rehabilitation",
+        "learning",
+        "cognitive-enhancement"
+      ],
+      "author": "Dra. Claudia Vega",
+      "date": "2024-10-09"
+    },
+    {
+      "id": 100,
+      "title": "Web3: La internet descentralizada",
+      "content": "Explora el futuro de la web. Blockchain, DApps, NFTs y la economía descentralizada.",
+      "category": "Blockchain",
+      "tags": ["web3", "decentralized-web", "dapps", "nfts", "defi"],
+      "author": "Cristian Torres",
+      "date": "2024-10-08"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<!-- Brand/Logo -->
+<div class="flex items-center space-x-3">
+  <div class="flex items-center justify-center w-8 h-8 bg-blue-600 rounded-lg">
+    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+      <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+  </div>
+  <div>
+    <h1 class="text-xl font-bold text-white">NgTests</h1>
+    <p class="text-xs text-gray-400 hidden sm:block">Blog de desarrollo</p>
+  </div>
+</div>
+
+<!-- Navigation Menu -->
+<nav class="hidden md:flex items-center space-x-6">
+  <a
+    href="/"
+    class="text-gray-300 hover:text-white transition-colors duration-200 font-medium"
+  >
+    Inicio
+  </a>
+ 
+</nav>
+
+<!-- Search and Actions -->
+<div class="flex items-center space-x-3">
+  <!-- Search input -->
+  <div class="hidden sm:block relative">
+    <input
+      type="text"
+      placeholder="Buscar posts..."
+      class="w-64 bg-gray-800 border border-gray-600 rounded-lg px-4 py-2 text-sm text-gray-200 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+    />
+    <svg
+      class="absolute right-3 top-2.5 w-4 h-4 text-gray-400"
+      fill="none"
+      stroke="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        d="m21 21-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+      ></path>
+    </svg>
+  </div>
+
+  <!-- Mobile menu button -->
+  <button
+    class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 transition-colors duration-200"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        d="M4 6h16M4 12h16M4 18h16"
+      ></path>
+    </svg>
+  </button>
+</div>
